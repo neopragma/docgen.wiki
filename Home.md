@@ -1,5 +1,15 @@
 Docgen is a Ruby gem that provides functionality to customize training material and presentation material. The base material is designed as a _template_ to which various custom attributes and content may be added, to prepare for particular events. 
 
+## Supported file types
+
+As of the time this was written, docgen supports the following file types:
+
+* Plain text => plain text
+* Plain text => HTML
+* Plain text => LaTeX
+* Plain text => PDF
+* Microsoft PowerPoint .pptx => Microsoft PowerPoint .pptx
+
 ## Text replacement
 
 [[https://github.com/neopragma/docgen/blob/master/images/docgen-text-replacement.png|alt="text replacement"]]
@@ -23,5 +33,7 @@ When docgen processes the file, it will replace the text "::class location::" in
 ```
 Welcome to beautiful Portland, Oregon!
 ```
+
+Text replacement works for all supported file types.
 
 
