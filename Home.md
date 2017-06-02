@@ -36,4 +36,9 @@ Welcome to beautiful Portland, Oregon!
 
 Text replacement works for all supported file types.
 
+## Microsoft PowerPoint (.pptx) customization
+
+[[https://github.com/neopragma/docgen/blob/master/images/pptx-customization.png|alt="pptx customization"]]
+
+In addition to text replacement on slides, docgen can apply a custom theme to produce a presentation deck tailored to a particular audience.
 
