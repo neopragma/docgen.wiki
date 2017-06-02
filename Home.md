@@ -21,3 +21,7 @@ When docgen processes the file, it will replace the text "::class location::" in
 ```
 Welcome to beautiful Portland, Oregon!
 ```
+
+[[https://github.com/neopragma/docgen/blob/master/images/docgen-text-replacement.png|alt="text replacement"]]
+
+
