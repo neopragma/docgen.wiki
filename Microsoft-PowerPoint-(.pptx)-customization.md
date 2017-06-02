@@ -1,6 +1,6 @@
 ## Apply custom theme
 
-In addition to text replacement on slides, docgen can apply a custom theme to produce a presentation deck tailored to a particular audience. To use this feature, you must prepare a .pptx or .potx file with a PowerPoint "template" (theme) stored in the zipped package as ```ppt/theme/theme1.xml```. 
+In addition to text replacement on slides, docgen can apply a custom theme to produce a presentation deck tailored to a particular audience. To use this feature, you must prepare a .pptx or .potx file with a PowerPoint "template" (theme) stored in the zipped package (that is, the ```.pptx``` file) as ```ppt/theme/theme1.xml```. 
 
 [[https://github.com/neopragma/docgen/blob/master/images/pptx-customization.png|alt="pptx customization"]]
 
