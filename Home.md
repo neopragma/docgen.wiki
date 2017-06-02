@@ -2,6 +2,8 @@ Docgen is a Ruby gem that provides functionality to customize training material 
 
 ## Text replacement
 
+[[https://github.com/neopragma/docgen/blob/master/images/docgen-text-replacement.png|alt="text replacement"]]
+
 Docgen replaces _placeholders_ in the template document with values obtained from a list of key-value pairs, where the key matches the text of the placeholder. 
 
 For example, assume a plain text template document contains the following line:
@@ -21,7 +23,5 @@ When docgen processes the file, it will replace the text "::class location::" in
 ```
 Welcome to beautiful Portland, Oregon!
 ```
-
-[[https://github.com/neopragma/docgen/blob/master/images/docgen-text-replacement.png|alt="text replacement"]]
 
 
