@@ -1,0 +1,1 @@
+Docgen is a Ruby gem that provides functionality to customize training material and presentation material. The base material is designed as a template to which various custom attributes and content may be added, to prepare for particular events. 
