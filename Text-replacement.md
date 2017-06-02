@@ -20,4 +20,4 @@ When docgen processes the file, it will replace the text "::class location::" in
 Welcome to beautiful Portland, Oregon!
 ```
 
-Text replacement works for all supported file types.
+Text replacement works for all [supported file types](https://github.com/neopragma/docgen/wiki/Supported-file-types).
