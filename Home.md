@@ -1,6 +1,6 @@
 Docgen is a Ruby gem that provides functionality to customize training material and presentation material. The base material is designed as a _template_ to which various custom attributes and content may be added, to prepare for particular events. 
 
-The basic functionality is to merge the template document with custom text values to produce a copy of the document that is tailored for a particular audience. 
+## Text replacement
 
 Docgen replaces _placeholders_ in the template document with values obtained from a list of key-value pairs, where the key matches the text of the placeholder. 
 
@@ -21,4 +21,3 @@ When docgen processes the file, it will replace the text "::class location::" in
 ```
 Welcome to beautiful Portland, Oregon!
 ```
-
