@@ -40,6 +40,6 @@ Text replacement works for all supported file types.
 
 [[https://github.com/neopragma/docgen/blob/master/images/pptx-customization.png|alt="pptx customization"]]
 
-In addition to text replacement on slides, docgen can apply a custom theme to produce a presentation deck tailored to a particular audience.
+In addition to text replacement on slides, docgen can apply a custom theme to produce a presentation deck tailored to a particular audience. To use this feature, you must prepare a .pptx or .potx file with a PowerPoint "template" (theme) stored in the zipped package as ```ppt/theme/theme1.xml```. Do not create a "themed deck" by hacking up the slides individually. Docgen will not recognize this as any sort of "theme."
 
 [In development: Support for inserting slides at selected points in the deck.]
