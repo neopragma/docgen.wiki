@@ -1,5 +1,9 @@
 Docgen is a Ruby gem that provides functionality to customize training material and presentation material. The base material is designed as a _template_ to which various custom attributes and content may be added, to prepare for particular events. 
 
+## Wiki sections
+
+* [Supported file types(https://github.com/neopragma/docgen/wiki/Supported-file-types)
+
 ## Supported file types
 
 As of the time this was written, docgen supports the following file types:
