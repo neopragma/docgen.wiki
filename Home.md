@@ -42,3 +42,4 @@ Text replacement works for all supported file types.
 
 In addition to text replacement on slides, docgen can apply a custom theme to produce a presentation deck tailored to a particular audience.
 
+[In development: Support for inserting slides at selected points in the deck.]
