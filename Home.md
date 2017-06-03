@@ -6,4 +6,3 @@ Docgen is a Ruby gem that provides functionality to customize training material 
 * [Text replacement](https://github.com/neopragma/docgen/wiki/Text-replacement)
 * [Microsoft PowerPoint (.pptx) customization](https://github.com/neopragma/docgen/wiki/Microsoft-PowerPoint-(.pptx)-customization)
 
-Support for additional file types is planned.
